@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Street Spec Auto Detailing</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0d0d0d;
+    color: white;
+}
+
+header {
+    background: black;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 2px solid red;
+}
+
+header img {
+    width: 250px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hero {
+    height: 80vh;
+    background: url('https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2') no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h2 {
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    border: 1px solid red;
+}
+
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.services, .pricing {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1a1a1a;
+    margin: 15px;
+    padding: 20px;
+    width: 250px;
+    border: 1px solid red;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: red;
+}
+
+input, textarea, select {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px 25px;
+    background: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+footer {
+    background: black;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid red;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" alt="Street Spec Logo">
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#booking">Book Now</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>Premium Detailing for Street & Show Cars</h2>
+</div>
+
+<section id="services" class="section">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Basic Detail</h3>
+            <p>Wash, vacuum, interior wipe</p>
+        </div>
+        <div class="card">
+            <h3>Full Detail</h3>
+            <p>Deep clean inside & out</p>
+        </div>
+        <div class="card">
+            <h3>Paint Correction</h3>
+            <p>Remove swirls & scratches</p>
+        </div>
+    </div>
+</section>
+
+<section id="pricing" class="section">
+    <h2>Pricing</h2>
+    <div class="pricing">
+        <div class="card">
+            <h3>$80</h3>
+            <p>Basic Detail</p>
+        </div>
+        <div class="card">
+            <h3>$150</h3>
+            <p>Full Detail</p>
+        </div>
+        <div class="card">
+            <h3>$300+</h3>
+            <p>Paint Correction</p>
+        </div>
+    </div>
+</section>
+
+<section id="booking" class="section">
+    <h2>Book a Detail</h2>
+    <form>
+        <input type="text" placeholder="Full Name" required><br>
+        <input type="tel" placeholder="Phone Number" required><br>
+        <input type="email" placeholder="Email" required><br>
+
+        <select required>
+            <option value="">Select Service</option>
+            <option>Basic Detail</option>
+            <option>Full Detail</option>
+            <option>Paint Correction</option>
+        </select><br>
+
+        <input type="date" required><br>
+        <textarea placeholder="Extra details (car type, condition, etc)"></textarea><br>
+
+        <button type="submit">Book Now</button>
+    </form>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>DM us on Instagram or call/text to book!</p>
+</section>
+
+<footer>
+    <p>© 2026 Street Spec Auto Detailing</p>
+</footer>
+
+</body>
+</html>
